@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=startup-consultant"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill startup-consultant` · Free tool: [SaaS metrics calculator](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=startup-consultant) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=startup-consultant) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🩺 Startup Growth Consultant — PH, OSS & GTM Audits
 
 An on-demand consulting agent, not a reading list. It runs expert-level reviews on the three highest-leverage startup growth moments:
@@ -33,4 +41,4 @@ MIT-0 — unrestricted use.
 
 ---
 
-*Iris (生姜 Iris), ex-COO @ AFFiNE, advisor to 150+ AI startups · [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*Iris (生姜 Iris), ex-COO @ AFFiNE, advisor to 150+ AI startups · [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
